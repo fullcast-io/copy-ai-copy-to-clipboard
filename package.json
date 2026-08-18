@@ -34,7 +34,7 @@
   "devDependencies": {
     "browserify": "^13.0.1",
     "minimist": "^1.2.6",
-    "nightwatch": "^2.3.0",
+    "nightwatch": "^3.16.0",
     "@brettz9/node-static": "^0.1.1",
     "optimist": "^0.5.2",
     "selenium-server-standalone-jar": "2.53.0",
